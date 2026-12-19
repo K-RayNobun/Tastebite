@@ -27,7 +27,7 @@ include 'includes/header.php';
             <a href="recipe.php?id=<?php echo $hero_recipe['id']; ?>" class="btn-primary" style="display: inline-block; margin-top: 20px; text-decoration: none; padding: 12px 32px; border-radius: 4px;">View Recipe</a>
         </div>
         <div class="hero-image">
-            <img src="assets/images/hero/Image.png" alt="<?php echo h($hero_recipe['title']); ?>">
+            <img src="<?php echo get_recipe_image($hero_recipe['image']); ?>" alt="<?php echo h($hero_recipe['title']); ?>">
         </div>
     </section>
     <?php else: ?>
@@ -122,7 +122,7 @@ include 'includes/header.php';
             foreach ($collections as $col): 
             ?>
                 <a href="category.php?name=<?php echo urlencode($col['name']); ?>" class="recipe-card">
-                    <img src="<?php echo $col['image']; ?>" alt="<?php echo h($col['name']); ?>">
+                    <img src="<?php echo get_recipe_image($col['image']); ?>" alt="<?php echo h($col['name']); ?>">
                     <div class="card-content collection-content">
                         <h3><?php echo h($col['name']); ?></h3>
                     </div>

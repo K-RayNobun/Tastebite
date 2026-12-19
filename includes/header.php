@@ -1,7 +1,7 @@
 <header class="header">
     <div class="logo">
         <a href="index.php">
-            <img src="about-page/images/logo.png" alt="Tastebite" height="32">
+            <img src="assets/images/about/logo.png" alt="Tastebite" height="32">
         </a>
     </div>
     <nav class="nav">

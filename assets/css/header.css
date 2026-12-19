@@ -192,7 +192,7 @@
     .nav a {
         padding: 15px 24px;
         width: 100%;
-        justify-content:间-between;
+        justify-content: space-between;
     }
 
     .dropdown-menu {

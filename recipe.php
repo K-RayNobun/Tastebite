@@ -34,7 +34,7 @@ include 'includes/header.php';
 
     <div class="recipe-meta">
         <div class="meta-item author">
-            <img src="<?php echo $recipe['author_avatar'] ?: 'https://randomuser.me/api/portraits/lego/1.jpg'; ?>" alt="<?php echo h($recipe['author']); ?>">
+            <img src="<?php echo ($recipe['author_avatar'] ?? '') ?: 'https://randomuser.me/api/portraits/lego/1.jpg'; ?>" alt="<?php echo h($recipe['author'] ?? 'Tastebite Chef'); ?>">
             <span><?php echo h($recipe['author']); ?></span>
         </div>
         <div class="meta-item date">

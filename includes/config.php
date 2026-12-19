@@ -15,19 +15,27 @@ function get_recipe_image($path) {
     if (empty($path)) {
         return 'assets/images/hero/Image.png'; // Site placeholder
     }
-    
+
     // If it's a full URL, return it
     if (filter_var($path, FILTER_VALIDATE_URL)) {
         return $path;
     }
-    
-    // Check if local file exists
-    if (!file_exists(BASE_PATH . $path)) {
-        // Return a category-specific placeholder if possible or generic
-        return 'assets/images/hero/Image.png'; 
+
+    // Build a list of candidate paths (legacy Figma-export paths -> real assets)
+    $candidates = [];
+    if (strpos($path, 'home-page/') === 0) {
+        $candidates[] = 'assets/images/' . substr($path, strlen('home-page/'));
     }
-    
-    return $path;
+    $candidates[] = $path;
+    $candidates[] = 'assets/images/' . ltrim($path, '/');
+
+    foreach ($candidates as $candidate) {
+        if (file_exists(BASE_PATH . $candidate)) {
+            return $candidate;
+        }
+    }
+
+    return 'assets/images/hero/Image.png';
 }
 
 // Site settings

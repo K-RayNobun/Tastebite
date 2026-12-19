@@ -1,10 +1,9 @@
 <footer class="footer">
     <div class="footer-top">
         <div class="footer-logo">
-            <img src="about-page/images/logo.png" alt="Tastebite" height="32">
+            <img src="assets/images/about/logo.png" alt="Tastebite" height="32">
             <div class="footer-quote">
-                "On the other hand, we denounce with righteous indignation and dislike men who are so beguiled
-                and demoralized by the charms of pleasure of the moment"
+                "Cooking is love made visible — every recipe on Tastebite is a story waiting to be shared around your table."
             </div>
         </div>
         <div class="footer-links">

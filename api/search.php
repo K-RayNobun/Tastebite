@@ -18,7 +18,7 @@ foreach ($results as $r) {
     $formatted[] = [
         'id' => $r['id'],
         'title' => $r['title'],
-        'image' => $r['image'],
+        'image' => get_recipe_image($r['image']),
         'category' => $r['category']
     ];
 }
