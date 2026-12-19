@@ -33,6 +33,23 @@ include 'includes/header.php';
     <h1 class="recipe-title"><?php echo h($recipe['title']); ?></h1>
 
     <div class="recipe-meta">
+        <?php if (!empty($recipe['prep_time']) || !empty($recipe['cook_time'])): ?>
+        <div class="meta-item time">
+            <i class="fa-regular fa-clock"></i>
+            <span><?php
+                $prep = $recipe['prep_time'] ?? '';
+                $cook = ($recipe['cook_time'] ?? '');
+                if ($cook === '0 min') $cook = '';
+                echo h(trim($prep . ($cook ? ' + ' . $cook : '')) ?: '30 min');
+            ?></span>
+        </div>
+        <?php if (!empty($recipe['servings'])): ?>
+        <div class="meta-item servings">
+            <i class="fa-solid fa-utensils"></i>
+            <span><?php echo (int)$recipe['servings']; ?> servings</span>
+        </div>
+        <?php endif; ?>
+        <?php endif; ?>
         <div class="meta-item author">
             <img src="<?php echo ($recipe['author_avatar'] ?? '') ?: 'https://randomuser.me/api/portraits/lego/1.jpg'; ?>" alt="<?php echo h($recipe['author'] ?? 'Tastebite Chef'); ?>">
             <span><?php echo h($recipe['author']); ?></span>
@@ -43,7 +60,7 @@ include 'includes/header.php';
         </div>
         <div class="meta-item comments-count">
             <i class="fa-regular fa-message"></i>
-            <span>25</span>
+            <span><?php echo (int)($recipe['comments_count'] ?? 0); ?></span>
         </div>
         <div class="meta-item stars">
             <?php for($i=0; $i<$recipe['rating']; $i++): ?>
@@ -64,15 +81,22 @@ include 'includes/header.php';
     <div class="recipe-details-bar">
         <div class="detail-box">
             <span class="label">PREP TIME</span>
-            <span class="value">15 MIN</span>
+            <span class="value"><?php echo h(strtoupper($recipe['prep_time'] ?? '15 MIN')); ?></span>
         </div>
         <div class="detail-box">
-            <span class="label">BAKE TIME</span>
-            <span class="value">45 MIN</span>
+            <span class="label"><?php echo ($recipe['cook_time'] ?? '') === '0 min' ? 'TOTAL TIME' : 'COOK TIME'; ?></span>
+            <span class="value"><?php
+                $cook = $recipe['cook_time'] ?? '45 MIN';
+                if ($cook === '0 min') {
+                    $prep = $recipe['prep_time'] ?? '15 min';
+                    $cook = strtoupper($prep);
+                }
+                echo h(strtoupper($cook));
+            ?></span>
         </div>
         <div class="detail-box">
             <span class="label">SERVINGS</span>
-            <span class="value">4 PEOPLE <i class="fa-solid fa-user-group"></i></span>
+            <span class="value"><?php echo (int)($recipe['servings'] ?? 4); ?> PEOPLE <i class="fa-solid fa-user-group"></i></span>
         </div>
         <button class="print-btn" id="print-recipe-alt"><i class="fa-solid fa-print"></i></button>
     </div>
@@ -84,13 +108,10 @@ include 'includes/header.php';
             <ul class="ingredient-list">
                 <?php if (isset($recipe['ingredients']) && !empty($recipe['ingredients'])): ?>
                     <?php foreach ($recipe['ingredients'] as $ing): ?>
-                        <li><label><input type="checkbox"><span class="custom-radio"></span> <?php echo h($ing['amount']); ?> <?php echo h($ing['unit']); ?> <?php echo h($ing['name']); ?></label></li>
+                        <li><label><input type="checkbox" class="ing-check"><span class="custom-check"></span> <?php echo h(trim(($ing['amount'] ?? '') . ' ' . ($ing['unit'] ?? ''))); ?> <?php echo h($ing['name']); ?></label></li>
                     <?php endforeach; ?>
                 <?php else: ?>
-                    <!-- Fallback for seed data -->
-                    <li><label><input type="checkbox"><span class="custom-radio"></span> 400g graham crackers</label></li>
-                    <li><label><input type="checkbox"><span class="custom-radio"></span> 150g unsalted butters, melted</label></li>
-                    <li><label><input type="checkbox"><span class="custom-radio"></span> 50g granulated sugar</label></li>
+                    <li><label><input type="checkbox" class="ing-check"><span class="custom-check"></span> See full ingredient list on the recipe card</label></li>
                 <?php endif; ?>
             </ul>
         </div>
@@ -107,18 +128,9 @@ include 'includes/header.php';
                         </li>
                     <?php endforeach; ?>
                 <?php else: ?>
-                    <!-- Fallback for seed data -->
                     <li>
                         <span class="step-num">1</span>
-                        <p>To prepare crust add graham crackers to a food processor and process until you reach fine crumbs. Add melted butter and pulse 3-4 times to coat crumbs with butter.</p>
-                    </li>
-                    <li>
-                        <span class="step-num">2</span>
-                        <p>Pour mixture into a 20cm (8") tart tin. Use the back of a spoon to firmly press the mixture out across the bottom and sides of the tart tin. Chill for 30 min.</p>
-                    </li>
-                    <li>
-                        <span class="step-num">3</span>
-                        <p>Preheat oven to 180°C (350°F). Bake crust for 10 minutes then let cool completely before adding filling.</p>
+                        <p>Full step-by-step instructions are being written by our chefs — check back soon!</p>
                     </li>
                 <?php endif; ?>
             </ol>

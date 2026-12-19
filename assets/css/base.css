@@ -382,3 +382,10 @@ button.btn-primary {
     }
     .reveal { opacity: 1; transform: none; }
 }
+
+/* ---------- Page container ---------- */
+.container {
+    max-width: var(--container-max-width, 1440px);
+    margin: 0 auto;
+    padding: 0 clamp(16px, 4vw, 40px);
+}

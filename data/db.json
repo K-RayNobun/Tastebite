@@ -26,133 +26,576 @@
   {
    "id": 1,
    "title": "Mix Veggies Cabbage Salad",
-   "image": "home-page/latest-recipes/Recipe/Image.png",
+   "image": "assets/images/recipes/r1.png",
    "author": "Tricia Albert",
    "author_id": 1,
    "rating": 5,
    "category": "Vegan",
    "is_latest": true,
-   "is_super_delicious": false
+   "is_super_delicious": false,
+   "description": "A crunchy, colorful cabbage salad tossed with fresh vegetables and a light citrus dressing. Ready in 15 minutes and packed with texture.",
+   "prep_time": "15 min",
+   "cook_time": "0 min",
+   "servings": 4,
+   "comments_count": 12,
+   "ingredients": [
+    {
+     "amount": "500",
+     "unit": "g",
+     "name": "green cabbage, shredded"
+    },
+    {
+     "amount": "2",
+     "unit": "",
+     "name": "carrots, julienned"
+    },
+    {
+     "amount": "1",
+     "unit": "",
+     "name": "red bell pepper, thinly sliced"
+    },
+    {
+     "amount": "3",
+     "unit": "tbsp",
+     "name": "olive oil"
+    },
+    {
+     "amount": "1",
+     "unit": "tbsp",
+     "name": "apple cider vinegar"
+    },
+    {
+     "amount": "1",
+     "unit": "tsp",
+     "name": "honey"
+    },
+    {
+     "amount": "1",
+     "unit": "",
+     "name": "bunch fresh parsley, chopped"
+    },
+    {
+     "amount": "",
+     "unit": "",
+     "name": "salt and black pepper to taste"
+    }
+   ],
+   "instructions": [
+    "Shred the cabbage finely with a sharp knife or mandoline and place it in a large salad bowl.",
+    "Add the julienned carrots, sliced bell pepper and chopped parsley.",
+    "In a small jar, whisk together the olive oil, apple cider vinegar, honey, salt and pepper.",
+    "Pour the dressing over the vegetables and toss until everything is well coated.",
+    "Let the salad rest for 5 minutes so the cabbage softens slightly, then serve chilled."
+   ]
   },
   {
    "id": 2,
    "title": "Strawberry Vanilla Splash",
-   "image": "home-page/latest-recipes/Recipe/Image-1.png",
+   "image": "assets/images/recipes/r2.png",
    "author": "Tricia Albert",
    "author_id": 1,
    "rating": 4,
    "category": "Smoothies",
    "is_latest": true,
-   "is_super_delicious": false
+   "is_super_delicious": false,
+   "description": "A creamy strawberry and vanilla shake made with fresh berries, vanilla ice cream and a splash of milk. Pure nostalgia in a glass.",
+   "prep_time": "10 min",
+   "cook_time": "0 min",
+   "servings": 2,
+   "comments_count": 34,
+   "ingredients": [
+    {
+     "amount": "300",
+     "unit": "g",
+     "name": "fresh strawberries, hulled"
+    },
+    {
+     "amount": "3",
+     "unit": "scoops",
+     "name": "vanilla ice cream"
+    },
+    {
+     "amount": "250",
+     "unit": "ml",
+     "name": "whole milk, chilled"
+    },
+    {
+     "amount": "1",
+     "unit": "tsp",
+     "name": "vanilla extract"
+    },
+    {
+     "amount": "1",
+     "unit": "tbsp",
+     "name": "honey (optional)"
+    }
+   ],
+   "instructions": [
+    "Reserve 4 strawberries for garnish and blend the rest until smooth.",
+    "Add the vanilla ice cream, milk, vanilla extract and honey to the blender.",
+    "Blend on high for 30-45 seconds until thick, creamy and frothy.",
+    "Pour into tall glasses and garnish with the reserved strawberries. Serve immediately."
+   ]
   },
   {
    "id": 3,
    "title": "Vanilla Mix Mango Smoothies",
-   "image": "home-page/latest-recipes/Recipe/Image-2.png",
+   "image": "assets/images/recipes/r3.png",
    "author": "Tricia Albert",
    "author_id": 1,
    "rating": 5,
    "category": "Smoothies",
    "is_latest": true,
-   "is_super_delicious": false
+   "is_super_delicious": false,
+   "description": "A tropical mango smoothie blended with creamy vanilla yogurt \u2014 sunshine in a glass, ready in five minutes.",
+   "prep_time": "5 min",
+   "cook_time": "0 min",
+   "servings": 2,
+   "comments_count": 21,
+   "ingredients": [
+    {
+     "amount": "2",
+     "unit": "",
+     "name": "ripe mangoes, peeled and cubed"
+    },
+    {
+     "amount": "200",
+     "unit": "g",
+     "name": "vanilla yogurt"
+    },
+    {
+     "amount": "150",
+     "unit": "ml",
+     "name": "coconut milk"
+    },
+    {
+     "amount": "1",
+     "unit": "tbsp",
+     "name": "lime juice"
+    },
+    {
+     "amount": "1",
+     "unit": "tsp",
+     "name": "vanilla extract"
+    }
+   ],
+   "instructions": [
+    "Add the mango cubes, vanilla yogurt, coconut milk, lime juice and vanilla to a blender.",
+    "Blend on high for 40 seconds until completely smooth and creamy.",
+    "Taste and add a touch of honey if the mangoes are not sweet enough.",
+    "Pour into glasses and serve immediately, garnished with a lime wheel."
+   ]
   },
   {
    "id": 4,
    "title": "Spinach Cabbage Rolls",
-   "image": "home-page/latest-recipes/Recipe/Image-3.png",
+   "image": "assets/images/recipes/r4.png",
    "author": "Tricia Albert",
    "author_id": 1,
    "rating": 5,
    "category": "Vegan",
    "is_latest": true,
-   "is_super_delicious": false
+   "is_super_delicious": false,
+   "description": "Tender cabbage leaves stuffed with a savory rice and herb filling, simmered in a light tomato sauce \u2014 comfort food at its best.",
+   "prep_time": "30 min",
+   "cook_time": "45 min",
+   "servings": 6,
+   "comments_count": 17,
+   "ingredients": [
+    {
+     "amount": "1",
+     "unit": "",
+     "name": "large green cabbage"
+    },
+    {
+     "amount": "250",
+     "unit": "g",
+     "name": "cooked rice"
+    },
+    {
+     "amount": "1",
+     "unit": "",
+     "name": "onion, finely diced"
+    },
+    {
+     "amount": "2",
+     "unit": "cloves",
+     "name": "garlic, minced"
+    },
+    {
+     "amount": "400",
+     "unit": "g",
+     "name": "canned crushed tomatoes"
+    },
+    {
+     "amount": "2",
+     "unit": "tbsp",
+     "name": "olive oil"
+    },
+    {
+     "amount": "1",
+     "unit": "tbsp",
+     "name": "smoked paprika"
+    },
+    {
+     "amount": "",
+     "unit": "",
+     "name": "fresh dill and salt to taste"
+    }
+   ],
+   "instructions": [
+    "Blanch the cabbage leaves in boiling water for 2 minutes until pliable, then drain.",
+    "Saut\u00e9 the onion and garlic in olive oil until soft, then mix with the cooked rice and paprika.",
+    "Place a spoonful of filling on each leaf, fold in the sides and roll tightly.",
+    "Arrange the rolls in a pot, cover with crushed tomatoes and simmer for 45 minutes.",
+    "Rest for 10 minutes, sprinkle with fresh dill and serve warm."
+   ]
   },
   {
    "id": 5,
    "title": "Chicken Sausage and Salad",
-   "image": "home-page/latest-recipes/Recipe/Image-4.png",
+   "image": "assets/images/recipes/r5.png",
    "author": "Tricia Albert",
    "author_id": 1,
    "rating": 4,
    "category": "Breakfast",
    "is_latest": true,
-   "is_super_delicious": false
+   "is_super_delicious": false,
+   "description": "Juicy grilled chicken sausages served over a crisp garden salad with a mustard vinaigrette \u2014 a quick protein-packed dinner.",
+   "prep_time": "15 min",
+   "cook_time": "15 min",
+   "servings": 4,
+   "comments_count": 28,
+   "ingredients": [
+    {
+     "amount": "4",
+     "unit": "",
+     "name": "chicken sausages"
+    },
+    {
+     "amount": "200",
+     "unit": "g",
+     "name": "mixed salad leaves"
+    },
+    {
+     "amount": "10",
+     "unit": "",
+     "name": "cherry tomatoes, halved"
+    },
+    {
+     "amount": "1",
+     "unit": "",
+     "name": "cucumber, sliced"
+    },
+    {
+     "amount": "2",
+     "unit": "tbsp",
+     "name": "wholegrain mustard"
+    },
+    {
+     "amount": "3",
+     "unit": "tbsp",
+     "name": "olive oil"
+    },
+    {
+     "amount": "1",
+     "unit": "tbsp",
+     "name": "white wine vinegar"
+    }
+   ],
+   "instructions": [
+    "Grill the chicken sausages over medium heat for 12-15 minutes, turning regularly.",
+    "Whisk the mustard, olive oil and vinegar into a smooth vinaigrette.",
+    "Toss the salad leaves, tomatoes and cucumber with the vinaigrette.",
+    "Slice the sausages diagonally and arrange on top of the salad. Serve while warm."
+   ]
   },
   {
    "id": 6,
    "title": "Fried Rice with Chicken",
-   "image": "home-page/latest-recipes/Recipe/Image-5.png",
+   "image": "assets/images/recipes/r6.png",
    "author": "Tricia Albert",
    "author_id": 1,
    "rating": 5,
    "category": "Breakfast",
    "is_latest": true,
-   "is_super_delicious": false
+   "is_super_delicious": false,
+   "description": "Classic wok-fried rice with tender chicken pieces, egg and vegetables \u2014 a weeknight favorite that beats takeout.",
+   "prep_time": "15 min",
+   "cook_time": "10 min",
+   "servings": 4,
+   "comments_count": 41,
+   "ingredients": [
+    {
+     "amount": "300",
+     "unit": "g",
+     "name": "chicken breast, diced"
+    },
+    {
+     "amount": "600",
+     "unit": "g",
+     "name": "cooked jasmine rice, chilled"
+    },
+    {
+     "amount": "2",
+     "unit": "",
+     "name": "eggs, beaten"
+    },
+    {
+     "amount": "1",
+     "unit": "",
+     "name": "carrot, diced"
+    },
+    {
+     "amount": "100",
+     "unit": "g",
+     "name": "frozen peas"
+    },
+    {
+     "amount": "3",
+     "unit": "tbsp",
+     "name": "soy sauce"
+    },
+    {
+     "amount": "2",
+     "unit": "tbsp",
+     "name": "sesame oil"
+    },
+    {
+     "amount": "2",
+     "unit": "cloves",
+     "name": "garlic, minced"
+    }
+   ],
+   "instructions": [
+    "Scramble the eggs in a hot wok with a little oil, then set aside.",
+    "Stir-fry the chicken until golden, then add garlic and carrot and cook for 2 minutes.",
+    "Add the chilled rice and peas, breaking up any clumps, and fry for 4-5 minutes.",
+    "Return the eggs, add soy sauce and sesame oil, and toss everything together.",
+    "Serve hot, garnished with spring onions."
+   ]
   },
   {
    "id": 7,
    "title": "Quick and Easy Strawberry Splash",
-   "image": "home-page/recipe/recipes/Image.png",
+   "image": "assets/images/recipes/r7.png",
    "author": "Tricia Albert",
    "author_id": 1,
    "rating": 5,
    "category": "Smoothies",
    "is_latest": false,
-   "is_super_delicious": true
+   "is_super_delicious": true,
+   "description": "A quick and easy strawberry shortcake with fluffy whipped cream and macerated berries \u2014 summer on a plate in under an hour.",
+   "prep_time": "20 min",
+   "cook_time": "35 min",
+   "servings": 8,
+   "comments_count": 52,
+   "ingredients": [
+    {
+     "amount": "500",
+     "unit": "g",
+     "name": "fresh strawberries"
+    },
+    {
+     "amount": "300",
+     "unit": "g",
+     "name": "all-purpose flour"
+    },
+    {
+     "amount": "150",
+     "unit": "g",
+     "name": "sugar"
+    },
+    {
+     "amount": "250",
+     "unit": "ml",
+     "name": "heavy cream"
+    },
+    {
+     "amount": "1",
+     "unit": "tbsp",
+     "name": "baking powder"
+    },
+    {
+     "amount": "120",
+     "unit": "ml",
+     "name": "whole milk"
+    },
+    {
+     "amount": "80",
+     "unit": "g",
+     "name": "butter, cold and cubed"
+    }
+   ],
+   "instructions": [
+    "Macerate half the strawberries with 3 tablespoons of sugar for 30 minutes.",
+    "Combine flour, baking powder, sugar and cold butter; rub until crumbly, then stir in milk.",
+    "Pat the dough into a round, bake at 200\u00b0C (400\u00b0F) for 15-18 minutes until golden.",
+    "Whip the cream with a spoon of sugar to soft peaks.",
+    "Layer the shortcake with whipped cream and macerated strawberries, then serve."
+   ]
   },
   {
    "id": 8,
    "title": "Chicken Sausage with Cabbage",
-   "image": "home-page/recipe/recipes/Image-1.png",
+   "image": "assets/images/recipes/r8.png",
    "author": "Tricia Albert",
    "author_id": 1,
    "rating": 5,
    "category": "Breakfast",
    "is_latest": false,
-   "is_super_delicious": true
+   "is_super_delicious": true,
+   "description": "Golden roasted chicken sausage pan-seared with tender cabbage and carrots \u2014 a hearty one-pan meal for busy evenings.",
+   "prep_time": "10 min",
+   "cook_time": "25 min",
+   "servings": 4,
+   "comments_count": 19,
+   "ingredients": [
+    {
+     "amount": "6",
+     "unit": "",
+     "name": "chicken sausages"
+    },
+    {
+     "amount": "1/2",
+     "unit": "",
+     "name": "green cabbage, cut in wedges"
+    },
+    {
+     "amount": "2",
+     "unit": "",
+     "name": "carrots, cut in batons"
+    },
+    {
+     "amount": "1",
+     "unit": "",
+     "name": "onion, sliced"
+    },
+    {
+     "amount": "3",
+     "unit": "tbsp",
+     "name": "olive oil"
+    },
+    {
+     "amount": "1",
+     "unit": "tsp",
+     "name": "caraway seeds"
+    },
+    {
+     "amount": "200",
+     "unit": "ml",
+     "name": "chicken stock"
+    }
+   ],
+   "instructions": [
+    "Sear the sausages in olive oil in a large pan until browned on all sides, then set aside.",
+    "Add the onion, cabbage wedges and carrots; cook for 6-8 minutes until edges caramelize.",
+    "Sprinkle over the caraway seeds, return the sausages and pour in the stock.",
+    "Cover and simmer for 15 minutes until the vegetables are tender.",
+    "Season generously and serve straight from the pan."
+   ]
   },
   {
    "id": 9,
    "title": "Spicy Pasta Bolognese",
-   "image": "home-page/recipe/recipes/Image-2.png",
+   "image": "assets/images/recipes/r9.png",
    "author": "Tricia Albert",
    "author_id": 1,
    "rating": 5,
    "category": "Pasta",
    "is_latest": false,
-   "is_super_delicious": true
+   "is_super_delicious": true,
+   "description": "A rich and spicy pasta bolognese with a slow-simmered tomato sauce, fresh basil and grated parmesan.",
+   "prep_time": "15 min",
+   "cook_time": "40 min",
+   "servings": 4,
+   "comments_count": 63,
+   "ingredients": [
+    {
+     "amount": "400",
+     "unit": "g",
+     "name": "spaghetti"
+    },
+    {
+     "amount": "500",
+     "unit": "g",
+     "name": "ground beef"
+    },
+    {
+     "amount": "800",
+     "unit": "g",
+     "name": "canned tomatoes"
+    },
+    {
+     "amount": "1",
+     "unit": "",
+     "name": "onion, finely chopped"
+    },
+    {
+     "amount": "2",
+     "unit": "cloves",
+     "name": "garlic, minced"
+    },
+    {
+     "amount": "1",
+     "unit": "tsp",
+     "name": "chili flakes"
+    },
+    {
+     "amount": "2",
+     "unit": "tbsp",
+     "name": "tomato paste"
+    },
+    {
+     "amount": "50",
+     "unit": "g",
+     "name": "parmesan, grated"
+    },
+    {
+     "amount": "1",
+     "unit": "",
+     "name": "bunch fresh basil"
+    }
+   ],
+   "instructions": [
+    "Brown the ground beef in a deep pan over high heat, breaking it into small pieces.",
+    "Add the onion and garlic and cook until softened, about 5 minutes.",
+    "Stir in the tomato paste, chili flakes, canned tomatoes, and simmer for 30 minutes.",
+    "Cook the spaghetti in salted boiling water until al dente.",
+    "Toss the pasta through the sauce, finish with basil and parmesan, and serve."
+   ]
   }
  ],
  "categories": [
   {
    "id": 1,
    "name": "Pasta",
-   "image": "home-page/popular-categories/Image.png"
+   "image": "assets/images/popular-categories/c-pasta.png"
   },
   {
    "id": 2,
    "name": "Pizza",
-   "image": "home-page/popular-categories/Image-1.png"
+   "image": "assets/images/popular-categories/c-pizza.png"
   },
   {
    "id": 3,
    "name": "Vegan",
-   "image": "home-page/popular-categories/Image-2.png"
+   "image": "assets/images/popular-categories/c-vegan.png"
   },
   {
    "id": 4,
    "name": "Desserts",
-   "image": "home-page/popular-categories/Image-3.png"
+   "image": "assets/images/popular-categories/c-dessert.png"
   },
   {
    "id": 5,
    "name": "Smoothies",
-   "image": "home-page/popular-categories/Image-4.png"
+   "image": "assets/images/popular-categories/c-smoothie.png"
   },
   {
    "id": 6,
    "name": "Breakfast",
-   "image": "home-page/popular-categories/Image-5.png"
+   "image": "assets/images/popular-categories/c-breakfast.png"
   }
  ]
 }

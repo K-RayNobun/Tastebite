@@ -228,29 +228,31 @@ body {
     line-height: 1.4;
 }
 
-.ingredient-list input[type="radio"] {
+.ingredient-list input.ing-check {
     display: none;
 }
 
-.custom-radio {
+.custom-check {
     display: inline-block;
     min-width: 24px;
     height: 24px;
     border: 2px solid #000;
-    border-radius: 50%;
+    border-radius: 6px;
     position: relative;
     flex-shrink: 0;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
-.ingredient-list input[type="radio"]:checked+.custom-radio {
+.ingredient-list input.ing-check:checked+.custom-check {
     border-color: var(--orange);
+    background: var(--orange);
 }
 
-.ingredient-list input[type="radio"]:checked+.custom-radio::after {
+.ingredient-list input.ing-check:checked+.custom-check::after {
     content: '\f00c';
     font-family: 'Font Awesome 6 Free';
     font-weight: 900;
-    color: var(--orange);
+    color: #fff;
     position: absolute;
     top: 50%;
     left: 50%;
