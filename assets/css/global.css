@@ -3,11 +3,15 @@
     --orange: #FF642F;
     --orange-light: #FFD7C9;
     --blue-light: #E3F1FF;
+    --bg-blue: #E3F1FF;
     --gray-text: #7f7f7f;
     --gray-light: #F9F9F9;
+    --light-gray-bg: #F9F9F9;
     --border-color: #E8E8E8;
     --white: #FFFFFF;
     --black: #000000;
+    --success-green: #5DE290;
+    --danger-red: #FF4242;
 
     /* Spacing */
     --content-max-width: 1110px;

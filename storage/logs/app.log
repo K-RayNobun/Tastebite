@@ -46,3 +46,11 @@
 [2026-12-19 19:06:30] [CRITICAL] Database Connection Failure: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name does not resolve
 [2026-12-19 19:06:30] [CRITICAL] Database Connection Failure: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name does not resolve
 [2026-12-19 19:06:30] [CRITICAL] Database Connection Failure: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name does not resolve
+[2026-12-19 19:07:14] [CRITICAL] Database Connection Failure: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name does not resolve
+[2026-12-19 19:07:14] [CRITICAL] Database Connection Failure: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name does not resolve
+[2026-12-19 19:07:26] [CRITICAL] Database Connection Failure: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name does not resolve
+[2026-12-19 19:07:26] [CRITICAL] Database Connection Failure: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name does not resolve
+[2026-12-19 19:07:38] [CRITICAL] Database Connection Failure: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name does not resolve
+[2026-12-19 19:07:38] [CRITICAL] Database Connection Failure: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name does not resolve
+[2026-12-19 19:07:49] [CRITICAL] Database Connection Failure: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name does not resolve
+[2026-12-19 19:07:49] [CRITICAL] Database Connection Failure: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for db failed: Name does not resolve

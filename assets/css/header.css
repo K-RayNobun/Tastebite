@@ -16,7 +16,7 @@
     display: block;
 }
 
-.nav ul {
+.nav > ul {
     list-style: none;
     display: flex;
     gap: 40px;
@@ -167,7 +167,7 @@
         order: 3;
     }
 
-    .nav ul {
+    .nav > ul {
         display: none;
         position: absolute;
         top: 100%;

@@ -18,14 +18,18 @@
     <meta name="twitter:description" content="<?php echo h($recipe['description'] ?? 'The best flavors in one place.'); ?>">
     <meta name="twitter:image" content="<?php echo isset($recipe['image']) ? $recipe['image'] : 'assets/images/hero/Image.png'; ?>">
 
+    <meta name="theme-color" content="#FF642F">
+    <link rel="icon" type="image/png" href="assets/images/about/32px.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Design System -->
+    <link rel="stylesheet" href="assets/css/base.css">
     <link rel="stylesheet" href="assets/css/global.css">
     <link rel="stylesheet" href="assets/css/header.css">
+    <link rel="stylesheet" href="components/modals/styles.css">
     
     <?php if (isset($extra_css)): ?>
         <?php foreach ($extra_css as $css): ?>
